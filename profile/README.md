@@ -1,12 +1,12 @@
 <img src="assets/studio-mark.svg" width="108" alt="A copper mite carrying a lightning bolt">
 
-# Lightning Dust Mite
+# LIGHTNING DUST MITE
 
 **Infinitely Curious. Relentlessly Efficient.**
 
 *An independent software engineering studio.*
 
-We’re an independent software engineering studio. We like small experiments that answer a concrete question, especially when they help us build tools that do more with fewer resources.
+We like small experiments that answer a concrete question, especially when they help us build tools that do more with fewer resources.
 
 ## What we’re building
 

@@ -19,7 +19,13 @@ class Artwork(HTMLParser):
             assert ET.parse(path).getroot().tag.endswith("}svg")
 
 
-assert body.startswith("<img") and "# Lightning Dust Mite" in body
+assert body.startswith("<img") and "# LIGHTNING DUST MITE" in body
+for phrase in (
+    "Infinitely Curious. Relentlessly Efficient.",
+    "An independent software engineering studio.",
+    "Your browser is not an IDE. But reading code should feel like one.",
+):
+    assert phrase in body
 Artwork().feed(body)
 assert re.findall(r"\]\((https?://[^ )]+)\)", body) == [
     "https://github.com/Lightning-Dust-Mite/codebax-in-browser"
