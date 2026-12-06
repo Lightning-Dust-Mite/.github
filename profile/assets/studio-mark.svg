@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 98" width="144" height="98" role="img" aria-labelledby="title">
+  <title id="title">A copper mite carrying a lightning bolt</title>
+  <rect width="144" height="98" rx="17" fill="#172923"/>
+  <g fill="none" stroke="#d8bd83" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m49 46-12-8-8 1m18 15-16-2-8 6m26 2-14 5-4 8m23-6-10 9-1 6"/>
+    <path d="m87 44 10-13 12-4m-18 24 14-9 12-1m-26 17 16 1 9 7m-29-1 14 8 2 8"/>
+  </g>
+  <ellipse cx="68" cy="52" rx="25" ry="20" transform="rotate(-22 68 52)" fill="#ca784c"/>
+  <ellipse cx="88" cy="44" rx="11" ry="10" fill="#da9565"/>
+  <circle cx="94" cy="42" r="2.3" fill="#172923"/>
+  <path d="m74 12-19 30 13-2-7 18 23-31-15 3z" fill="#fff1aa"/>
+</svg>
