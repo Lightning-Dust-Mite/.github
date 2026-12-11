@@ -29,6 +29,6 @@ for phrase in (
 Artwork().feed(body)
 assert re.findall(r"\]\((https?://[^ )]+)\)", body) == [
     "https://github.com/Lightning-Dust-Mite/codebax-in-browser",
-    "https://github.com/Chisanan232#agentic-work-philosophy-awp",
+    "https://github.com/Chisanan232/agentic-work-philosophy",
 ]
 print("Profile heading, artwork, alt text and public product link verified.")
