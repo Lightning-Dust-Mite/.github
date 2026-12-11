@@ -16,4 +16,4 @@ Codebax-in-Browser brings local-first Python and TypeScript code navigation to G
 
 ## How we work
 
-We prototype early, measure the cost on the user’s device, and keep the evidence with the change. Correctness, accessibility and independent review are part of getting a change ready to ship.
+We prototype early, measure the cost on the user’s device, and keep the evidence with the change. Correctness, accessibility and independent review are part of getting a change ready to ship. Our founder's open philosophy, [Agentic Work Philosophy](https://github.com/Chisanan232#agentic-work-philosophy-awp) ("Think deeply. Do only what matters."), informs that approach: subtract before optimizing, keep experiments meaningful, and measure outcomes.
